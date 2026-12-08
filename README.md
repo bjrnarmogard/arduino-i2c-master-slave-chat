@@ -1,5 +1,7 @@
 # Arduino I2C Master–Slave Serial Bridge (`Wire.h`)
 
+![Workbench Setup](setup.jpg)
+
 A hands-on hardware implementation of **I2C (Inter-Integrated Circuit) Master–Slave communication** between two Arduino Uno boards using the standard `Wire.h` library. Characters typed into the Master's Serial Monitor are transmitted over the two-wire I2C bus (`SDA`/`SCL`) and immediately displayed on the Slave's Serial Monitor.
 
 *Inspired by the I2C communication recipes in **Arduino Cookbook** (O'Reilly), built, debugged, and documented on the workbench by **Bjørnar Mogård**.*
